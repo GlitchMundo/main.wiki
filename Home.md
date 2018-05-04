@@ -12,7 +12,8 @@ hahah
 
 
 ### 26/06
-- São Paulo -- [DiceZ Burguer](https://www.google.com.br/maps/place/DiceZ/@-23.54563,-46.69093,15z/data=!4m5!3m4!1s0x0:0xc49edb3ead2ae602!8m2!3d-23.54563!4d-46.69093) 
+- São Paulo -- [DiceZ Burguer] (https://www.google.com.br/maps/place/DiceZ/@-23.54563,-46.69093,15z/data=!4m5!3m4!1s0x0:0xc49edb3ead2ae602!8m2!3d-23.54563!4d-46.69093) 
+
 | Horário       | Atividade     | Quem  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
