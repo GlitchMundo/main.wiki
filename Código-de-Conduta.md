@@ -24,7 +24,7 @@ Assédio inclui comentários de natureza ofensiva relacionados, mas não limitad
 
 Participantes que forem avisados que seu comportamentos se encaixam nesses comportamentos devem parar imediatamente, sob o risco de serem convidados a se retirar. 
 
-Expositores, convidados, patrocinadores ou prestadores de serviço e colaboradores do local do evento também estão sujeitos a política anti-assédio. Em especial, eles não devem fazer uso de imagens, atividades ou outros materiais de cunho sexual ou sexualizado. Expositores e pessoal do estande não pode usar trajes, uniformes ou fantasias sexualizadas ou contribuir na criação de um abiente sexulizado. Estas regras podem ser revistas caso o evento todo ou uma área do mesmo tenha idade mínima para entrada, a ser discutido com a direção geral do glitch.
+Expositores, convidados, patrocinadores ou prestadores de serviço e colaboradores do local do evento também estão sujeitos a política anti-assédio. Em especial, eles não devem fazer uso de imagens, atividades ou outros materiais de cunho sexual ou sexualizado. Expositores e pessoal do estande não pode usar trajes, uniformes ou fantasias sexualizadas ou contribuir na criação de um ambiente sexualizado. Estas regras podem ser revistas caso o evento todo ou uma área do mesmo tenha idade mínima para entrada, a ser discutido com a direção geral do Glitch.
 
 Tome cuidado com as palavras que você usa. Suas palavras podem ter sentidos diferentes para outras pessoas, incluso sentidos que você não esperava. Lembre-se que comentários e piadas de cunho racista, machista ou excludentes de determinado grupo não são apropriados para nenhum espaço Glitch, não importa idade indicativa. Xingamentos em excesso e piadas ofensivas não são bem-vindas.
 
