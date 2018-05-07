@@ -1,7 +1,9 @@
 # [Glitch Mundo](home)
 # [Código de Conduta](código-de-conduta)
 # [Formatos](formatos)
-- [Conversa Aberta](conversa-aberta)
 - [Glitch-Célula](glitch-celula)
+- [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
-
+- [Glitch-Test](glitch-test)
+- [Exposição Glitchada](exposição-glitchada)
+- [Joga aí](joga-aí)
