@@ -10,6 +10,7 @@ hahah
 ## Glitch Mundo 1.0!
 ### 25/06
 - São Paulo -- 
+
 | Horário       | Atividade     | Facilitador  |
 | ------------- |:-------------:| -----:|
 | O que é independente?  | [Conversa Aberta](conversa-aberta) | André Asai |
