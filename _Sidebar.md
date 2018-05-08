@@ -1,4 +1,5 @@
 # [Glitch Mundo](home)
+# [Manifesto](manifesto)
 # [Código de Conduta](código-de-conduta)
 # [Formatos](formatos)
 - [Glitch-Célula](glitch-celula)
