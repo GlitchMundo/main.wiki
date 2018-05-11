@@ -1,6 +1,6 @@
 Esse é o nome da menor unidade coletiva de desenvolvedores e também, é a base de todo Glitch-Mundo.
 
-# Lições Básicas
+# Lições básicas
 Qualquer grupo pode se organizar para formar uma célula e toda célula pode se organizar para promover os demais formatos. É importante que todo mundo na célula tenha o mesmo espaço para se expressar, é importante que todas as decisões grandes sejam tomadas coletivamente. A célula pode escolher representantes por maioria simples, mas estes cargos tem que ser rotativos.
 
 # Recomendações
