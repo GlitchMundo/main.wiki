@@ -1,6 +1,6 @@
 Espaço aberto para testar jogos.
 
-# Informações básicas
+# Lições básicas
 
 É preciso um espaço com mesas e cadeiras, e um espaço de tempo em que tudo pode acontecer. Todos podem trazer seus próprios jogos, mas é importante que tragam o que é necessário para ser jogado. Se o jogo em VR, é preciso trazer os headsets. Se o jogo é de PC, traga laptops e controles. 
 
