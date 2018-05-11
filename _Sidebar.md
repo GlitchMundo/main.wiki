@@ -2,7 +2,7 @@
 # [Manifesto](manifesto)
 # [Código de Conduta](código-de-conduta)
 # [Formatos](formatos)
-- [Glitch-Célula](glitch-celula)
+- [Glitch-Célula](glitch-célula)
 - [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
 - [Glitch-Test](glitch-test)
