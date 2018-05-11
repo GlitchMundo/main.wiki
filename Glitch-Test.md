@@ -8,7 +8,7 @@ Jogos digitais e analógicos são bem vindos!
 
 Não é preciso trazer seu jogo para participar, jogadores são mais que bem vindos!
 
-# Sugestões
+# Recomendações
 
 - Fazer em um sábado ou domingo, para ser mais fácil de pessoas que trabalhem participarem.
 - Fazer plaquinhas dos jogos, caso muitos apareçam.
