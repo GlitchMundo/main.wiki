@@ -1,6 +1,6 @@
 Meio feira, meio o que vocês quiserem. Foco na produção local, de jogos e de tudo mais.
 
-# Lições Básicas
+# Lições básicas
 Uma feira de duração curta, com mesas ou barracas para cada expositor. 
 
 O ideal é ter uma curadoria de expositores e que os expositores não se concentrem apenas na área de jogos e videogames, mas que representem um amplo espectro da criatividade humana. Expositores podem apenas estar mostrando algo que fizeram, testando o uso de suas criações ou mesmo vendendo-as. 
