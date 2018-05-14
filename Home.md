@@ -23,11 +23,7 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 # Próximos Glitch Mundo
 ## Glitch Mundo 1.0!
 ### 25/06
-- São Paulo -- 
-
-| Horário       | Atividade     | Facilitador  |
-| ------------- |:-------------:| -----:|
-| O que é independente?  | [Conversa Aberta](conversa-aberta) | André Asai |
+_Em breve._
 
 ### 26/06
 - São Paulo -- [DiceZ Burguer](https://www.google.com.br/maps/place/DiceZ/@-23.54563,-46.69093,15z/data=!4m5!3m4!1s0x0:0xc49edb3ead2ae602!8m2!3d-23.54563!4d-46.69093) 
@@ -57,8 +53,10 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 |     -     | Agenda ainda sendo definida | [Ajude na discussão da agenda aqui.](https://docs.google.com/document/d/1zldCaDF8Pob5AuwJR7BCHGzgcjUAE-XTkWD919SU7wA/edit?usp=sharing) |
 
 ### 29/06
+_Em breve._
 
 ### 30/06
+_Em breve._
 
 ### 01/06
 São Paulo
