@@ -34,9 +34,9 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 
 | Horário       | Atividade     | Quem  |
 | ------------- |:-------------:| -----:|
-|  -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
-|  -     | Flash Day Tattoo      |   A ser decidido  |
-|  -     | Batalha de Ilustradores      |     A ser decidido  |
+|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
+|     -     | Flash Day Tattoo      |   A ser decidido    |
+|     -     | Batalha de Ilustradores      |     A ser decidido    |
 
 
 ### 27/06
@@ -44,9 +44,9 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 
 | Horário       | Atividade     | Quem  |
 | ------------- |:-------------:| -----:|
-|  -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
-|  -     | Flash Day Tattoo      |   A ser decidido  |
-|  -     | Zine de GDDs (GDDump Zine)      |     A ser decidido  |
+|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
+|     -     | Flash Day Tattoo      |   A ser decidido     |
+|     -     | Zine de GDDs (GDDump Zine)      |     A ser decidido     |
 
 ### 28/06
 
