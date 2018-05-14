@@ -32,6 +32,7 @@ _Em breve._
 | ------------- |:-------------:| -----:|
 |     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
 |     -     | Flash Day Tattoo      |   A ser decidido    |
+|     -     | Zine de GDDs (GDDump Zine)      |     A ser decidido     |
 |     -     | Batalha de Ilustradores      |     A ser decidido    |
 
 
