@@ -50,6 +50,12 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 
 ### 28/06
 
+- Curitiba @ [Hot Milk](https://www.google.com.br/maps/place/HOTMILK/@-25.4518674,-49.2538922,15z/data=!4m2!3m1!1s0x0:0x280bed912bc03c41?sa=X&ved=0ahUKEwjbw7n8rv7aAhUEGJAKHTjWBrQQ_BIItgEwEQ) 
+
+| Horário       | Atividade     | Quem  |
+| ------------- |:-------------:| -----:|
+|     -     | Agenda ainda sendo definida | [Ajude na discussão da agenda aqui.](https://docs.google.com/document/d/1zldCaDF8Pob5AuwJR7BCHGzgcjUAE-XTkWD919SU7wA/edit?usp=sharing) |
+
 ### 29/06
 
 ### 30/06
