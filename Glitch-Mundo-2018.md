@@ -1,8 +1,25 @@
 _**PS:** Se você quiser organizar suas próprias atividades nessa primeira edição, entre no [Discord](https://discord.gg/kdM6GPB) para coordenarmos todas as iniciativas de forma organizada._
 
 Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Festival](http://www.bigfestival.com.br), que irá ocorrer entre os dias 26 a 30 de junho, em São Paulo. Até o presente momento temos duas [células](célula) do Glitch Mundo, organizando as atividades abaixo:
-
-## Glitch Mundo 1.0!
+## Mostra de Jogos
+Iremos exibir em um ambiente festivo cerca de 10 jogos (5 para cada dia), onde o frequentador pode jogar os jogos ali juntamente de seus criadores. Conjuntamente, serão realizados micropainéis com os desenvolvedores para eles falarem sobre seus projetos, e estes serão registrados em vídeo e disponibilizados futuramente pela Internet.
+### Lista de jogos a serem exibidos:
+### 26/06
+_Em breve._
+### 27/06
+_Em breve._
+### Flash Day Tattoo
+Tatuadores estarão disponíveis em dias específicos com uma seleção de desenhos, a maior parte relacionados à cultura de jogos.
+### Lista de tatuadores:
+_Em breve._
+### Batalha de Ilustradores
+4 ilustradores entram, apenas 1 sai! Será duas partidas de live drawing, durando 20 minutos cada. Os ilustradores deverão desenhar a partir de um tema tirado na hora. O público irá votar qual desenho é o melhor, tudo isso com a presença de um Mc, para agitar toda a competição.
+### Lista de ilustradores:
+_Em breve._
+### Zine de GDDs
+Uma zine para acolher, reunir e celebrar ideias de jogos diferentes, em forma de GDDs de uma página, com ideias estranhas, “não rentáveis”, sobre temas que não costumam ser abordados em jogos. Quanto mais diverso, melhor!
+***
+## Calendário
 ### 25/06
 _Em breve._
 
