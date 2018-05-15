@@ -2,7 +2,7 @@ _**PS:** Se você quiser organizar suas próprias atividades nessa primeira edi�
 
 Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Festival](http://www.bigfestival.com.br), que irá ocorrer entre os dias 26 a 30 de junho, em São Paulo. Até o presente momento temos duas [células](célula) do Glitch Mundo, organizando as atividades abaixo:
 ## Mostra de Jogos
-Iremos exibir em um ambiente festivo cerca de 10 jogos (5 para cada dia), onde o frequentador pode jogar os jogos ali juntamente de seus criadores. Conjuntamente, serão realizados micropainéis com os desenvolvedores para eles falarem sobre seus projetos, e estes serão registrados em vídeo e disponibilizados futuramente pela Internet.
+Iremos exibir em um ambiente festivo cerca de **10 jogos** (5 para cada dia), onde o frequentador pode jogar os jogos ali juntamente de seus criadores. Conjuntamente, serão realizados micropainéis com os desenvolvedores para eles falarem sobre seus projetos, e estes serão registrados em vídeo e disponibilizados futuramente pela Internet.
 ### Lista de jogos a serem exibidos:
 ### 26/06
 _Em breve._
@@ -13,7 +13,7 @@ Tatuadores estarão disponíveis em dias específicos com uma seleção de desen
 ### Lista de tatuadores:
 _Em breve._
 ## Batalha de Ilustradores
-4 ilustradores entram, apenas 1 sai! Será duas partidas de live drawing, durando 20 minutos cada. Os ilustradores deverão desenhar a partir de um tema tirado na hora. O público irá votar qual desenho é o melhor, tudo isso com a presença de um Mc, para agitar toda a competição.
+**4 ilustradores entram, apenas 1 sai!** Será duas partidas de live drawing, durando 20 minutos cada. Os ilustradores deverão desenhar a partir de um tema tirado na hora. O público irá votar qual desenho é o melhor, tudo isso com a presença de um Mc, para agitar toda a competição.
 ### Lista de ilustradores:
 _Em breve._
 ## Zine de GDDs
@@ -28,9 +28,9 @@ _Em breve._
 
 | Horário       | Atividade     | Quem  |
 | ------------- |:-------------:| -----:|
-|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
+|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://goo.gl/forms/jwT6ax8AOUeXRxP43) |
 |     -     | Flash Day Tattoo      |   A ser decidido    |
-|     -     | Zine de GDDs (GDDump Zine)      |     A ser decidido     |
+|     -     | Zine de GDDs (GDDump Zine)      |     [Submeta sua ideia de GDD aqui](https://goo.gl/forms/383TDttwL4hlAZty1)    |
 |     -     | Batalha de Ilustradores      |     A ser decidido    |
 
 
@@ -39,9 +39,9 @@ _Em breve._
 
 | Horário       | Atividade     | Quem  |
 | ------------- |:-------------:| -----:|
-|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://docs.google.com/forms/d/e/1FAIpQLScCVVhcOAD_iqFnAi_cSIEHOdGwf10ccfDKb3hqn6RuSzxWVg/viewform) |
+|     -     | Mostra de Jogos | [Submeta seu jogo aqui](https://goo.gl/forms/jwT6ax8AOUeXRxP43) |
 |     -     | Flash Day Tattoo      |   A ser decidido     |
-|     -     | Zine de GDDs (GDDump Zine)      |     A ser decidido     |
+|     -     | Zine de GDDs (GDDump Zine)      |     [Submeta sua ideia de GDD aqui](https://goo.gl/forms/383TDttwL4hlAZty1)     |
 
 ### 28/06
 
