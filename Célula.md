@@ -4,6 +4,8 @@
 É importante que todos na célula tenham o mesmo espaço para se expressar, e que todas as decisões grandes sejam tomadas coletivamente. A célula pode escolher representantes por maioria simples, mas estes cargos tem de ser rotativos.
 
 # Como montar sua célula
+Para criar uma nova célula, você só precisa juntar duas ou mais pessoas com interesses ou logisticas comuns. Por exemplo, vocês podem montar a célula de desenvolvedores da sua cidade, ou uma célula de pixel artists brasileiros não importa de onde, ou uma célula para os estudantes de jogos de um estado. Uma mesma pessoa pode estar em mais de uma célula e é preciso um mínimo de duas pessoas para formalizar uma célula. Células não são limitadas geograficamente, uma mesma cidade pode ter uma ou várias células. Simples assim.
+
 Para facilitar a comunicação entre as células e para ter acesso às ferramentas de organização e divulgação, entre em nosso [Discord](https://discord.gg/kdM6GPB) e expresse seu interesse no canal **criando-novas-celulas**. A partir daí, a nova célula ganhará um canal público e um canal para a organização, assim como permissão para modificar esse [repositório](https://github.com/GlitchMundo/main).
 
 # Boas Práticas
