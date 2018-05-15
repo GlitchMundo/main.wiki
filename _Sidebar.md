@@ -12,4 +12,4 @@
 - [Glitch-Test](glitch-test)
 - [Mostra de Jogos](mostra-de-jogos)
 - [Joga aí](joga-aí)
-- [Zine de GDDs](zine-de-gdd)
+- [Zine de GDDs](zine-de-gdds)
