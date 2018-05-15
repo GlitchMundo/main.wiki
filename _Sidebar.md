@@ -1,7 +1,7 @@
 # [Glitch Mundo](home)
 # [Manifesto](manifesto)
 # [Código de Conduta](código-de-conduta)
-# [Células do Glitch Mundo](célula)
+# [Células](célula)
 # [Formatos](formatos)
 - [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
