@@ -20,7 +20,19 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 
 **Juntos somos mais fortes. Juntos, nós somos independentes.**
 
-# Próximos Glitch Mundo
+# Como funciona?
+Este repositório irá funcionar como um manual de boas práticas para organizar um evento e um histórico das edições anteriores, para consulta.
+
+Por ser um evento descentralizado, qualquer um pode organizar sua própria célula e realizar seus eventos, desde que respeitando os códigos de conduta. Você também pode se ligar a algum grupo já exsitente, basta olhar as células que já existem. As conversas entre os envolvidos se dão através do canal do Discord.
+
+Não existem formatos predefinidos para o Glitch, então se você está organizando um evento sinta-se à vontade para experimentar. Em nossa wiki existem alguns formatos que podem ser utilizados.
+
+# A Primeira Edição
+
+Para nossa primeira edição, estamos organizando de forma paralela ao BIG Festival, que irá ocorrer entre os dias 26 a 30 de junho, em São Paulo. Até o presente momento temos duas células do Glitch Mundo, organizando as atividades abaixo:
+
+_**PS:** Se você quiser organizar suas próprias atividades nessa primeira edição, entre no Discord para coordenarmos todas as iniciativas de forma organizada._
+
 ## Glitch Mundo 1.0!
 ### 25/06
 _Em breve._
