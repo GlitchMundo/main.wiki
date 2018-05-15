@@ -1,4 +1,5 @@
-Meio feira, meio o que vocês quiserem. Foco na produção local, de jogos e de tudo mais.
+# Como funciona
+Meio feira, meio o que vocês quiserem. Foco na produção local de arts & crafts e jogos.
 
 # Lições básicas
 Uma feira de duração curta, com mesas ou barracas para cada expositor. 
@@ -9,5 +10,6 @@ Se não houver uma praça de alimentação ou algo assim por perto, é important
 
 # Recomendações
 - Não se recomenda que sejam vendidos itens de propriedade intelectual que não pertença aos expositores, como objetos de grandes franquias. O foco desse evento é celebrar o pequeno criador e suas obras.
-- Dê preferencia, faça junto com outro evento para compartilhar público.
-- Abrir formulário público para inscrição de expositores. 
+- Faça junto com outro evento para compartilhar o público.
+- Abrir formulário público para inscrição de expositores.
+- Promova nas mídias sociais os trabalhos dos expositores.
