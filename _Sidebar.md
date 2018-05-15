@@ -4,6 +4,8 @@
 # [Células](célula)
 - [Glitch Mundo SP](glitch-mundo-são-paulo)
 - [Glitch Mundo Cwb](glitch-mundo-curitiba)
+# Eventos
+- [Glitch Mundo 2018](glitch-mundo-2018)
 # [Formatos](formatos)
 - [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
