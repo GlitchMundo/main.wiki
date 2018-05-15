@@ -17,7 +17,7 @@ _Em breve._
 ### Lista de ilustradores:
 _Em breve._
 ## Zine de GDDs
-Uma zine para acolher, reunir e celebrar ideias de jogos diferentes, em forma de GDDs de uma página, com ideias estranhas, “não rentáveis”, sobre temas que não costumam ser abordados em jogos. Quanto mais diverso, melhor!
+Uma zine para acolher, reunir e celebrar ideias de jogos diferentes, em forma de GDDs de uma página, com ideias estranhas sobre temas que não costumam ser abordados em jogos. Quanto mais diverso, melhor!
 ***
 ## Calendário
 ### 25/06
