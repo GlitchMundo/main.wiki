@@ -2,6 +2,8 @@
 # [Manifesto](manifesto)
 # [Código de Conduta](código-de-conduta)
 # [Células](célula)
+- [Glitch Mundo SP](glitch-mundo-são-paulo)
+- [Glitch Mundo Cwb](glitch-mundo-curitiba)
 # [Formatos](formatos)
 - [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
