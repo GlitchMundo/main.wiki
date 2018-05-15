@@ -10,5 +10,5 @@
 - [Conversa Aberta](conversa-aberta)
 - [Glitch-Festa](glitch-festa)
 - [Glitch-Test](glitch-test)
-- [Exposição Glitchada](exposição-glitchada)
+- [Mostra de Jogos](mostra-de-jogos)
 - [Joga aí](joga-aí)
