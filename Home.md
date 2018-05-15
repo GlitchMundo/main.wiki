@@ -37,4 +37,4 @@ Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Fest
 Clique [aqui](glitch-mundo-2018) para saber mais detalhes
 
 # Nós precisamos de você!
-Queria que tivesse mais coisas? Quer organizar ajudar a mobilizar o pessoal durante essa semana? Está em uma cidade que ainda não está na agenda? Faça parte da mudança, entre no nosso [Discord!](https://discord.gg/kdM6GPB)
+Queria que tivesse mais coisas? Quer organizar ajudar a mobilizar o pessoal durante essa semana? Está em uma cidade que ainda não está na agenda? Faça parte da mudança, entre no nosso [Discord!](https://discord.gg/3P2Q5eM)
