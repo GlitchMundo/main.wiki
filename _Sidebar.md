@@ -1,6 +1,7 @@
 # [Glitch Mundo](home)
 # [Manifesto](manifesto)
 # [Código de Conduta](código-de-conduta)
+# [Diretrizes](diretrizes)
 # [Células](célula)
 - [Glitch Mundo SP](glitch-mundo-são-paulo)
 - [Glitch Mundo Cwb](glitch-mundo-curitiba)
