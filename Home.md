@@ -23,13 +23,13 @@ Para isso, vamos coletivamente nos organizar para promover e fortalecer a comuni
 # Como funciona?
 Este repositório irá funcionar como um manual de boas práticas para organizar um evento e um histórico das edições anteriores, para consulta.
 
-Por ser um evento descentralizado, qualquer um pode organizar sua própria [célula](célula) e realizar seus eventos, desde que respeitando o [código de conduta](código-de-conduta). Você também pode se ligar a algum grupo já existente, basta olhar as [células](célula) que já existem. As conversas entre os envolvidos se dão através do canal do [Discord](https://discord.gg/kdM6GPB).
+Por ser um evento descentralizado, qualquer um pode organizar sua própria [célula](célula) e realizar seus eventos, desde que respeitando o [código de conduta](código-de-conduta). Você também pode se ligar a algum grupo já existente, basta olhar as [células](célula) que já existem. As conversas entre os envolvidos se dão através do canal do [Discord](https://discord.gg/JMj4JYQ).
 
 Não existem formatos predefinidos para o Glitch, então se você está organizando um evento sinta-se à vontade para experimentar. Em nossa wiki existem alguns [formatos](formatos) que podem ser utilizados.
 
 # A Primeira Edição
 
-_**PS:** Se você quiser organizar suas próprias atividades nessa primeira edição, entre no [Discord](https://discord.gg/kdM6GPB) para coordenarmos todas as iniciativas de forma organizada._
+_**PS:** Se você quiser organizar suas próprias atividades nessa primeira edição, entre no [Discord](https://discord.gg/JMj4JYQ) para coordenarmos todas as iniciativas de forma organizada._
 
 Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Festival](http://www.bigfestival.com.br), que irá ocorrer entre os dias 26 a 30 de junho, em São Paulo.
 
@@ -37,4 +37,4 @@ Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Fest
 Clique [aqui](glitch-mundo-2018) para saber mais detalhes
 
 # Nós precisamos de você!
-Queria que tivesse mais coisas? Quer organizar ajudar a mobilizar o pessoal durante essa semana? Está em uma cidade que ainda não está na agenda? Faça parte da mudança, entre no nosso [Discord!](https://discord.gg/3P2Q5eM)
+Queria que tivesse mais coisas? Quer organizar ajudar a mobilizar o pessoal durante essa semana? Está em uma cidade que ainda não está na agenda? Faça parte da mudança, entre no nosso [Discord!](https://discord.gg/JMj4JYQ)
