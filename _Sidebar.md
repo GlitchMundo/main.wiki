@@ -12,5 +12,5 @@
 - [Glitch-Festa](glitch-festa)
 - [Glitch-Test](glitch-test)
 - [Mostra de Jogos](mostra-de-jogos)
-- [Joga aí](joga-aí)
+- [Jogaí](jogaí)
 - [Zine de GDDs](zine-de-gdds)
