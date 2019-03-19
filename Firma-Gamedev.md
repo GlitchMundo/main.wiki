@@ -8,5 +8,9 @@ Fora as edições anuais do Glitch Mundo, a Firma Gamedev faz as **Festas da Fir
 # Participou dos eventos
 [Glitch Mundo 2018](glitch-mundo-2018)
 
+# Links
+- **[Facebook](https://www.facebook.com/Firma-GameDev-SP-2565941250113739)**
+- **[Youtube](https://www.youtube.com/channel/UCduIbqeNtQxDlIr7FSPF66g)**
+
 # Pessoas para Contato
 - André Asai: [@el_asae](https://twitter.com/el_asae)
