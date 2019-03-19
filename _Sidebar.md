@@ -1,5 +1,5 @@
 # [Glitch Mundo](home)
-- [Manifesto](manifesto)
+- [Manifesto sobre o independente](manifesto-sobre-o-independente)
 - [Código de Conduta](código-de-conduta)
 - [Diretrizes](diretrizes)
 # [Células](célula)
