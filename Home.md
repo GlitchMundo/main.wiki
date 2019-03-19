@@ -1,40 +1,39 @@
 # Glitch Mundo
-### Um jeito diferente de pensar sobre coisas
+## Uma comunidade de organizadores com um jeito diferente de pensar as coisas
 
-O Glitch Mundo é um espaço seguro e aberto de jogos e experiências interativas. É tão aberto que não só todo mundo pode ir, mas todo mundo pode fazer! Saiba mais sobre como organizar seu Glitch Mundo aqui. É tão seguro que cada existência do Glitch Mundo deve seguir nosso [código de conduta](código-de-conduta).
+O Glitch Mundo é uma **rede aberta** focado em conectar organizações existentes de games e artes e fomentar a criação de novas organizações locais.
 
-# Manifesto
+Com o surgimento de organizações e coletivos com foco local, queremos criar uma rede de desenvolvedores de jogos do Brasil todo, organizados em grupos menores, que se unem para fazer coisas que acham importantes para todos os desenvolvedores. Uma vez por ano, unimos nossos esforços para a realização de um festival, espalhado em várias cidades pelo Brasil!
 
-A palavra independente está sendo usada por grandes corporações para benefício próprio. Embora seja um termo difícil de definir, independente com certeza não é:
+## Como faço para participar?
+O Glitch Mundo é uma rede aberta, qualquer um pode fazer parte! Basta sua organização obedecer nosso **[código de conduta](https://github.com/GlitchMundo/main/wiki/c%C3%B3digo-de-conduta)** e os membros da organização participarem de nossas conversas e movimentações pelo **[Discord](https://discord.gg/JMj4JYQ)**.
 
-- Que priorize ou se adeque à uma política estrita de mercado, colocando relevância artística, cultural e social em segundo plano;
-- Que reproduz ou fomenta práticas de trabalho insalubre, além de ambientes competitivos no quesito moral e meritocrático;
-- Bancado ou fazendo propaganda de grandes corporações;
-- Estruturado e propagador do status-quo e do establishment. 
-
-Nós somos os desenvolvedores independentes. Independentes de verdade, que vivem de suor e lágrimas para conseguir pagar as contas do mês. Não somos uma pessoa nem uma panelinha delas. Nós somos um coletivo, um conjunto de mentes diferentes que passaram por jornadas diversas e com um único objetivo:
-
-Nós queremos colocar o coração de volta no desenvolvimento independente. 
-
-Para isso, vamos coletivamente nos organizar para promover e fortalecer a comunidade. Faremos células pequenas, grandes, encontros, palestras, festas, mobilizações, piquetes, e o que mais for julgado necessário pelos nossos integrantes. Nessa nossa busca, nós não vamos deixar ninguém para trás.
+# O Festival Glitch Mundo
+Realizado pela primeira vez em 2018, o festival do Glitch Mundo ocorre de forma paralela ao BIG Festival, e é uma coleção de eventos locais em diferentes cidades, focados em suprir as necessidades das comunidades locais de games. Em nossa primeira edição, o Glitch Mundo aconteceu em São Paulo, Curitiba e Natal, e esperamos que em 2019 nosso alcance aumente para outras cidades!
 
 **Juntos somos mais fortes. Juntos, nós somos independentes.**
 
-# Como funciona?
-Este repositório irá funcionar como um manual de boas práticas para organizar um evento e um histórico das edições anteriores, para consulta.
+# Quem faz parte da rede
+- **Firma Gamedev** (São Paulo)
+- **Glitch-tyba** (Curitiba)
 
-Por ser um evento descentralizado, qualquer um pode organizar sua própria [célula](célula) e realizar seus eventos, desde que respeitando o [código de conduta](código-de-conduta). Você também pode se ligar a algum grupo já existente, basta olhar as [células](célula) que já existem. As conversas entre os envolvidos se dão através do canal do [Discord](https://discord.gg/JMj4JYQ).
+# Recursos para quem está começando
+Para você que quer começar a organizar coisas, estamos reunindo um material de boas práticas e dicas para guiá-los. Todo o material que colocamos aqui está de alguma forma em português.
 
-Não existem formatos predefinidos para o Glitch, então se você está organizando um evento sinta-se à vontade para experimentar. Em nossa wiki existem alguns [formatos](formatos) que podem ser utilizados.
+**[Lista de Recursos para organizadores de evento independentes](https://www.evernote.com/shard/s434/sh/280eace2-615b-4a3c-a510-4de72037331f/5828551ab4c8e7d62a87eb6960a4050e)**
 
-# A Primeira Edição
+### Recursos
+- **[Lista de recursos para organizadores (versão wiki)](https://github.com/GlitchMundo/main/wiki/Materiais-para-organizadores)**
+- **[Manifesto sobre o independente](manifesto-sobre-o-independente)**
+- **[Código de conduta](código-de-conduta)**
 
-_**PS:** Se você quiser organizar suas próprias atividades nessa primeira edição, entre no [Discord](https://discord.gg/JMj4JYQ) para coordenarmos todas as iniciativas de forma organizada._
+# O que a rede faz
+De forma prática, estabelecemos uma conexão fácil entre as diferentes organizações locais espalhadas pelo Brasil (e quem sabe outras regiões) para:
+- Troca de experiências
+- Intercâmbio de jogos e talentos
+- Ações conjuntas para a realização de eventos e outros tipos de movimentações
 
-Para nossa primeira edição, estamos organizando de forma paralela ao [BIG Festival](http://www.bigfestival.com.br), que irá ocorrer entre os dias 26 a 30 de junho, em São Paulo.
-
-## Glitch Mundo 1.0!
-Clique [aqui](glitch-mundo-2018) para saber mais detalhes
-
-# Nós precisamos de você!
-Queria que tivesse mais coisas? Quer organizar ajudar a mobilizar o pessoal durante essa semana? Está em uma cidade que ainda não está na agenda? Faça parte da mudança, entre no nosso [Discord!](https://discord.gg/JMj4JYQ)
+# Onde você pode nos achar
+## [Discord](https://discord.gg/JMj4JYQ)
+## [Página do Facebook](https://web.facebook.com/glitchmundo/)
+## Grupo do Facebook
