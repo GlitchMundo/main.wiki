@@ -1,7 +1,7 @@
 # Das organizações associadas:
 Para uma organização ser considerada associada à rede Glitch Mundo ele precisa se comprometer em fazer duas coisas:
-- Obedecer ao [código de conduta](Código-de-Conduta) 
-- Fazer parte do festival Glitch Mundo, realizando eventos na sua cidade (ou em São Paulo) durante o período do festival, que normalmente acontece nos mesmo dias do BIG Festival.
+- Obedecer ao **[código de conduta](Código-de-Conduta)**.
+- **Fazer parte do festival Glitch Mundo**, realizando eventos na sua cidade (ou em São Paulo) durante o período do festival, que normalmente acontece nos mesmo dias do BIG Festival.
 
 Cada organização tem total autonomia para se autogerir e liberdade para decidir seus próprios passos. Temos uma lista de formatos sugeridos e recursos para ajudar os organizadores, assim como incentivamos o intercâmbio entre as organizações, mas fica ao critério de cada grupo qual o rumo que irá seguir.
 
