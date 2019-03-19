@@ -1,4 +1,5 @@
 # Definição
+
 É a menor unidade coletiva de desenvolvedores e a base de todo o **Glitch Mundo**. A célula é responsável por organizar eventos locais, de qualquer periodicidade. Qualquer grupo pode se organizar para formar uma célula e toda célula pode se organizar para promover os diferentes formatos de evento. 
 
 É importante que todos na célula tenham o mesmo espaço para se expressar, e que todas as decisões grandes sejam tomadas coletivamente. A célula pode escolher representantes por maioria simples, mas estes cargos tem de ser rotativos.
