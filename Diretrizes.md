@@ -1,5 +1,5 @@
-# Da formação das células:
-- Uma cidade pode ter mais de uma célula.
+# Das organizações:
+- 
 
 - Uma célula pode se dividir em mais, dependendo de dificuldades de comunicação ou encontro. Mais de uma célula também podem se juntar.
 
