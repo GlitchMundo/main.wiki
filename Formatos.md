@@ -1,23 +1,22 @@
-Gostou demais do nosso [manifesto](manifesto.html)? Nosso [código de conduta](Código-de-Conduta) não te assustou? O GlitchMundo é aberto, o que significa que você pode juntar uns parsa e organizar o seu. Fizemos uma lista de organizações que vocês podem fazer.
+Gostou demais do nosso [manifesto](manifesto-sobre-o-independente) Nosso [código de conduta](Código-de-Conduta) não te assustou? O **GlitchMundo** é aberto, o que significa que **você pode juntar uns parsa e organizar o seu**. Fizemos uma lista de formatos de eventos que vocês podem fazer.
 
-# Glitch-Célula
-
-Esse é o nome da menor unidade coletiva de desenvolvedores. [Continuar lendo](glitch-célula)
+Vocês pode acessar informações pertinentes para organizadores nos **[materiais para organizadores](Materiais-para-organizadores)**.
 
 # Eventos
 
 ## Conversa Aberta
 
-Espaço de discussão democrático sobre um assunto específico [Continuar lendo](conversa-aberta)
+Espaço de discussão democrático sobre um assunto específico 
+[Continuar lendo](conversa-aberta)
 
-## Glitch-Festa
+## Festa
 
-Meio feira, meio o que vocês quiserem. [Continuar lendo](glitch-festa)
+Meio feira, meio o que vocês quiserem. 
+[Continuar lendo](festa)
 
-[Exemplo do primeiro Glitch Festa](https://www.facebook.com/glitchfesta/)
+Exemplo: [Glitch Festa](https://web.facebook.com/pg/glitchmundo/photos/?tab=album&album_id=408389489640223)
 
-## Glitch-Test
+## Sessões de Playteste
 
-Evento focado em play-test. [Continuar lendo](glitch-test)
-
-## Glitch-Chão
+Evento focado em play-test. 
+[Continuar lendo](playteste)
