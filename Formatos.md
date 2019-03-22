@@ -5,18 +5,19 @@ Vocês pode acessar informações pertinentes para organizadores nos **[materiai
 # Eventos
 
 ## Conversa Aberta
-
 Espaço de discussão democrático sobre um assunto específico 
 [Continuar lendo](conversa-aberta)
 
 ## Feira
-
 Meio feira, meio o que vocês quiserem. 
 [Continuar lendo](feira)
 
 Exemplo: [Glitch Festa](https://web.facebook.com/pg/glitchmundo/photos/?tab=album&album_id=408389489640223)
 
-## Sessões de Playteste
+## Jogaí
+Espaço aberto para mostrar os jogos para o público interessado
+[Continuar lendo](jogaí)
 
+## Sessões de Playteste
 Evento focado em play-test. 
 [Continuar lendo](playteste)
