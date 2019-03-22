@@ -15,6 +15,7 @@ Seja legal com os outros. Não insulte, desestimule ou seja condescendente com o
 Respeite o espaço de fala dos demais participantes. A principal força do Glitch Mundo é dar espaço para todos. Evite interromper outros participantes, fazer comentários inapropriados ou falar em nome de grupos que você não representa.
 
 **Participantes que não respeitem estas regras serão convidados a se retirar pelos organizadores.**
+
 **Organizações que não façam seu trabalho em reforçar esse ambiente seguro e diverso serão excluídos da rede Glitch Mundo.**
 
 Obrigada por ajudar a tornar esses eventos especiais e seguros para todos!
