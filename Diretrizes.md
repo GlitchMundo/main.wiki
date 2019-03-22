@@ -1,5 +1,5 @@
 # Das organizações associadas:
-Para uma organização ser considerada associada à rede Glitch Mundo ele precisa se comprometer em fazer duas coisas:
+Para uma organização ser considerada associada à **rede Glitch Mundo** ele precisa se comprometer em fazer duas coisas:
 - Obedecer ao **[código de conduta](Código-de-Conduta)**.
 - **Fazer parte do festival Glitch Mundo**, realizando eventos na sua cidade (ou em São Paulo) durante o período do festival, que normalmente acontece nos mesmo dias do BIG Festival.
 
@@ -14,6 +14,6 @@ Cada organização tem total autonomia para se autogerir e liberdade para decidi
 
 - **Acessibilidade:** Num mundo ideal, todos os eventos aconteceriam em lugares com acesso para pessoas com baixa mobilidade e com intérpretes de linguagem de sinais. No entanto, a realidade é que isso não é tão alcançável mas deve ser ao menos mantido em mente.
 
-- Embora as decisões sejam tomadas coletivamente, é imprescindível que uma pessoa seja o porta-voz do evento fala facilitar a comunicação. Outras áreas, como segurança e infraestrutura, também podem ter porta-vozes responsáveis pela comunicação e organização dessas áreas.
+- Embora as decisões sejam tomadas de forma coletiva e independente, é imprescindível que  cada organização escolha uma pessoa para ser o porta-voz dos eventos que elas estarão organizando para facilitar a comunicação.
 
 - Ter alguma forma de registro sobre o que foi feito durante os encontros.
