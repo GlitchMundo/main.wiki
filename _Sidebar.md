@@ -1,8 +1,8 @@
 # [Glitch Mundo](home)
 - [Diretrizes](diretrizes)
-- [Materiais para organizadores](materiais-para-organizadores)
 - [Código de Conduta](código-de-conduta)
 - [Manifesto sobre o independente](manifesto-sobre-o-independente)
+# [Materiais para organizadores](materiais-para-organizadores)
 # Eventos
 - [Glitch Mundo 2018](glitch-mundo-2018)
 # [Organizações](organização)
