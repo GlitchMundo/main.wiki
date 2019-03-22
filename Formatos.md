@@ -9,10 +9,10 @@ Vocês pode acessar informações pertinentes para organizadores nos **[materiai
 Espaço de discussão democrático sobre um assunto específico 
 [Continuar lendo](conversa-aberta)
 
-## Festa
+## Feira
 
 Meio feira, meio o que vocês quiserem. 
-[Continuar lendo](festa)
+[Continuar lendo](feira)
 
 Exemplo: [Glitch Festa](https://web.facebook.com/pg/glitchmundo/photos/?tab=album&album_id=408389489640223)
 
