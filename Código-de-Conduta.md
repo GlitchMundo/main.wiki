@@ -1,4 +1,4 @@
-O principal objetivo da rede Glitch Mundo é permitir o encontro, interação e colaboração entre a comunidade de desenvolvedores e artistas e interessados nessas áreas. 
+O principal objetivo da rede **Glitch Mundo** é permitir o encontro, interação e colaboração entre a comunidade de desenvolvedores e artistas e interessados nessas áreas. 
 
 Nós valorizamos a participação de cada um dos membros da comunidade e queremos que todos, sem exceção, tenham uma experiência agradável e construtiva. Desta forma, todos os participantes devem mostrar respeito e cortesia para com os demais participantes em todos os eventos das organizações da rede Glitch Mundo, independente se faça parte da organização ou se é um participante dos eventos das organizações da rede.
 
@@ -6,7 +6,7 @@ Para deixar claro o que é esperado de cada indivíduo, todos os participantes, 
 
 # TL;DR
 
-Todo evento  das organizações que fazem parte da rede Glitch Mundo tem como um de seus objetivos principais promover um espaço livre de assédio para todos os participantes, independente de gênero, orientação sexual, condição física ou genética, aparência física, tamanho corporal, raça ou religião. Não será tolerado nenhum tipo de assédio aos participantes.
+Todo evento  das organizações que fazem parte da rede **Glitch Mundo** tem como um de seus objetivos principais **promover um espaço livre de assédio para todos os participantes**, independente de gênero, orientação sexual, condição física ou genética, aparência física, tamanho corporal, raça ou religião. Não será tolerado nenhum tipo de assédio aos participantes.
 
 Toda comunicação deve ser apropriada para uma audiência das mais diversas origens e formações. Imagens e linguagem de cunho sexual não são apropriadas para eventos comuns, a não ser que os mesmos tenham idade indicativa.
 
@@ -14,8 +14,8 @@ Seja legal com os outros. Não insulte, desestimule ou seja condescendente com o
 
 Respeite o espaço de fala dos demais participantes. A principal força do Glitch Mundo é dar espaço para todos. Evite interromper outros participantes, fazer comentários inapropriados ou falar em nome de grupos que você não representa.
 
-Participantes que não respeitem estas regras serão convidados a se retirar pelos organizadores.
-Organizações que não façam seu trabalho em reforçar esse ambiente seguro e diverso serão excluídos da rede Glitch Mundo.
+**Participantes que não respeitem estas regras serão convidados a se retirar pelos organizadores.**
+**Organizações que não façam seu trabalho em reforçar esse ambiente seguro e diverso serão excluídos da rede Glitch Mundo.**
 
 Obrigada por ajudar a tornar esses eventos especiais e seguros para todos!
 
@@ -33,11 +33,11 @@ Tome cuidado com as palavras que você usa. Suas palavras podem ter sentidos dif
 
 Caso algum participante fira qualquer parte deste código de conduta, os organizadores podem tomar qualquer ação que lhe pareça apropriada, incluindo avisar o perpetrador ou sua expulsão do espaço.
 
-O Glitch Mundo é um espaço aberto e seguro, e para tal, precisamos ser intolerantes com a intolerância. 
+**O Glitch Mundo é um espaço aberto e seguro, e para tal, precisamos ser intolerantes com a intolerância. **
 
 # Informações de Contato
 
-Se você foi vítima de qualquer dos comportamentos aqui descritos ou presenciou seu acontecimento, por favor contacte imediatamente alguém da organização. A organização estará usando algum tipo de marcação. Caso não encontre membros da organização, procure pelo Asai ou Thais.
+Se você foi vítima de qualquer dos comportamentos aqui descritos ou presenciou seu acontecimento, por favor contacte imediatamente alguém da organização. A organização estará usando algum tipo de marcação. Caso não encontre membros da organização, procure pelo Andre Asai ou Thais Weiller.
 
 # Licença
 
