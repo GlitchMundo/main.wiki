@@ -3,8 +3,6 @@ A cidade de Curitiba foi uma das primeiras cidades a ter uma edição do GlitchM
 
 Pensando nisso, resolvemos facilitar a parte de encontros. Todo primeiro sábado do mês, todos os desenvolvedores de jogos que são ou estiverem em Curitiba estão convidadíssimos para beber uma cerveja, tomar um suco, e falar da vida. Esse é o [Glitch-Tyba](https://www.facebook.com/glitchtyba/)! Sejam bem vindos, e é proibido falar de negócios!
 
-Existe também o Test-tyba que é o encontro em que falamos de negócios! Todo terceiro sábado do mês o Test-tyba é feito para fazer networking, testar seus jogos ou os dos outros devs. Traga seus protótipos e cartões de visita para a jogatina!
-
 # Participou dos eventos
 [Glitch Mundo 2018](glitch-mundo-2018)
 
